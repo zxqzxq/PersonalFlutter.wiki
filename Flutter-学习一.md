@@ -34,3 +34,50 @@ if ( b * b - 4 * a * c > 0 ) {
 在 Dart 中由于历史原因（前后对多行注释方式进行了修改）有两种注释方式，一种是 /// ，另外一种则是 / **......* / 或者 /*......*/ ，这两种都可以使用。/**......*/ 和 /*......*/ 这种块级注释方式在其他语言（比如 JavaScript ）中是比较常用的，但是在 Dart 中我们更倾向于使用 /// ，后续我们所有的代码都按照这个规范来注释。
 
 多行注释涉及类的注释和函数的注释。两者在注释方法上一致。首先是用一句话来解释该类或者函数的作用，其次使用空行将注释和详细注释进行分离，在空行后进行详细的说明。如果是类，在详细注释中，补充该类作用，其次应该介绍返回出去的对象功能，或者该类的核心方法。如果是函数，则在详细注释中，补充函数中的参数以及返回的数据对象。
+```
+import 'package:flutter/material.dart';
+
+/// APP 首页入口
+
+/// 
+
+/// 本模块函数，加载状态类组件HomePageState
+
+class HomePage extends StatefulWidget {
+
+  @override
+
+  createState() => new HomePageState();
+
+}
+
+/// 首页有状态组件类
+
+///
+
+/// 主要是获取当前时间，并动态展示当前时间
+
+class HomePageState extends State<HomePage> {
+
+  /// 获取当前时间戳
+
+  ///
+
+  /// [prefix]需要传入一个前缀信息
+
+  /// 返回一个字符串类型的前缀信息：时间戳
+
+  String getCurrentTime(String prefix) {
+
+  }
+
+  /// 有状态类返回组件信息
+
+  @override
+
+  Widget build(BuildContext context) {
+
+  }
+
+}
+```
