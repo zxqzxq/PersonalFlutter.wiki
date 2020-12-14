@@ -81,3 +81,14 @@ class HomePageState extends State<HomePage> {
 
 }
 ```
+### 库引入规范
+Dart 为了保持代码的整洁，规范了 import 库的顺序。将 import 库分为了几个部分，每个部分使用空行分割。分为 dart 库、package 库和其他的未带协议头（例如下面中的 util.dart ）的库。其次相同部分按照模块的首字母的顺序来排列，例如下面的代码示例：
+```
+import 'dart:developer';
+
+import 'package:flutter/material.dart';
+
+import 'package:two_you_friend/pages/home_page.dart';
+
+import 'util.dart';
+```
